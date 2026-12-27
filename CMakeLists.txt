@@ -58,7 +58,7 @@ else()
 endif()
 
 # ---------- recorder_gui: the shared GUI view ----------
-# Needs the UI framework (src_VkCanvasLbLaw: app_shell, canvas, text), which only the platform repository
+# Needs the UI framework (src_VulkanCanvas: app_shell, canvas, text), which only the platform repository
 # knows how to build for its OS. It sets RECORDER_GUI_LINK_LIBS to the framework targets (a list) BEFORE
 # add_subdirectory(); without it only recorder_core exists (standalone / Clipforge / tests).
 if(TARGET recorder_core AND RECORDER_GUI_LINK_LIBS)
